@@ -1,0 +1,9 @@
+# Python 3.10+ (tested with Python 3.12)
+rdkit>=2024.9
+scikit-learn>=1.5
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+joblib>=1.3
+# Optional: xlsx input support
+openpyxl>=3.1

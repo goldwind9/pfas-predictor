@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.log
+
+# Raw and processed training data are downloaded/rebuilt by scripts;
+# the small example inventory and all trained models are kept in the repo.
+data/raw/
+data/processed/
+
+# Local editor/OS files
+.DS_Store
+Thumbs.db
